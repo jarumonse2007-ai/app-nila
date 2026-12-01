@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Nila - Repositorio F-Droid</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 520px;
+      margin: 40px auto;
+      padding: 20px;
+      line-height: 1.5;
+      color: #1f2328;
+    }
+    .caja {
+      background: #f6f8fa;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      padding: 16px;
+      margin: 16px 0;
+      word-break: break-all;
+    }
+    button {
+      background: #1f883d;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1a7f37;
+    }
+  </style>
+</head>
+<body>
+  <h1>Repositorio F-Droid: App Nila</h1>
+  <p>Para instalar la aplicación, copia esta dirección y agrégala en la app de <strong>F-Droid</strong> (Menú &gt; Repositorios &gt; +):</p>
+  <div class="caja">
+    <code id="url">https://jarumonse2007-ai.github.io/app-nila/repo</code>
+  </div>
+  <button onclick="navigator.clipboard.writeText('https://jarumonse2007-ai.github.io/app-nila/repo'); this.textContent='¡Enlace copiado!';">
+    Copiar enlace del repositorio
+  </button>
+</body>
+</html>
